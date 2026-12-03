@@ -273,6 +273,19 @@
   }
 }
 
+// A single tall screenshot outside a compare pair; capped so it doesn't fill a whole screen.
+.case-compare__item--narrow {
+  max-width: 560px;
+}
+
+// A full-length phone screenshot; shows only the top (the legacy home page through
+// Sealing Devices) and expands to the rest.
+.case-compare__item--tall img {
+  aspect-ratio: 376 / 437;
+  object-fit: cover;
+  object-position: top;
+}
+
 .case-zoom {
   position: relative;
   display: block;

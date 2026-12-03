@@ -15,8 +15,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jost:wght@400;600;700&family=Public+Sans:wght@400;500;600;700&family=Work+Sans:wght@400;700&display=swap">
-    <link rel="stylesheet" type="text/css" href="dist/styles.css?v=99802162">
-    <script src="app/js/script.js?v=5b1339f2" defer=""></script>
+    <link rel="stylesheet" type="text/css" href="dist/styles.css?v=702a51a3">
+    <script src="app/js/script.js?v=95543f1d" defer=""></script>
     <title>BDIExpress Case Study &mdash; Dan Bingman</title>
     <link rel="icon" href="app/images/favicon.ico" sizes="any">
     <link rel="icon" href="app/images/favicon.svg" type="image/svg+xml">
@@ -112,12 +112,42 @@
                     <h2 class="case-section__title">Key decisions</h2>
 
                     <div class="case-decision">
-                        <h3 class="case-decision__title">Using one size for buttons, quantity fields, and inputs</h3>
-                        <p>Developers had been sizing controls page by page, so a quantity field and its Add to Cart button often didn&rsquo;t line up. I set shared heights for buttons, quantity fields, and input fields so every control feels the same across pages, and buyers recognize them wherever they appear.</p>
+                        <h3 class="case-decision__title">Keeping button colors consistent across every page</h3>
+                        <p>Developers had been choosing button colors page by page, so the same action could look different from one page to the next. I set one rule for the whole site: the primary call to action is always the same color, and the secondary button, usually Buy Now, is a darker tone of that color. Buyers can tell the two apart at a glance and recognize them wherever they appear.</p>
                         <div class="case-compare">
                             <figure class="case-compare__item">
                                 <img src="app/images/Screenshot%202026-10-25%20102910.png" alt="Checkout screen where section headers, Edit buttons, the Review button, and the Place Order button all use the same navy blue">
                                 <figcaption>Before: Inconsistent use of color</figcaption>
+                            </figure>
+                            <figure class="case-compare__item">
+                                <img src="app/images/bdiexpress-checkout-after-desktop.png" alt="Redesigned Review and Place Order screen at desktop size: outlined Edit and Review buttons, a single yellow Place Order button, and matching heights for buttons, inputs, and the quantity stepper">
+                                <figcaption>After: One primary action color, shared control heights</figcaption>
+                            </figure>
+                        </div>
+                        <figure class="case-compare__item case-compare__item--narrow">
+                            <a class="case-zoom" href="app/images/PDP%20_%20Smart%20Supply.png" aria-label="Expand the product card screenshot">
+                                <img src="app/images/PDP%20_%20Smart%20Supply.png" alt="The same product card for a Milwaukee impact wrench at desktop, tablet, and mobile widths. At every size, a yellow Add To Requisition button sits above a darker orange Buy Now button">
+                                <span class="case-zoom__hint" aria-hidden="true">Click to expand</span>
+                            </a>
+                            <figcaption>One product card at desktop, tablet, and mobile sizes: Add To Requisition in the primary color, Buy Now in its darker tone every time</figcaption>
+                        </figure>
+                        <div class="case-options">
+                            <p class="case-options__title">Options I weighed</p>
+                            <ul>
+                                <li>Staying with the existing brand colors &mdash; that left only navy, green, and red. Green and red were already recognized as status colors for success and warning, and using navy for everything was the problem we started with.</li>
+                                <li>Using other shades of red and green &mdash; shades different enough from the status colors would have had unacceptable WCAG contrast ratings, making button text hard to read.</li>
+                                <li class="case-options__chosen">Adding yellow as a complementary color &mdash; chosen. On the color wheel, yellow sits across from navy and rounds out the brand&rsquo;s red and green, so it stands out without being mistaken for a status color. A darker orange tone of it became the secondary Buy Now button.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="case-decision">
+                        <h3 class="case-decision__title">Making every page work on desktop and mobile</h3>
+                        <p>The platform upgrade gave BDIExpress a mobile site that had never been designed. I designed each page for desktop and mobile together, using the same components and colors at every size and rearranging them to fit the screen, so moving between devices feels as seamless as possible.</p>
+                        <div class="case-compare">
+                            <figure class="case-compare__item">
+                                <div class="case-placeholder" role="img" aria-label="Before screenshot placeholder">[Before]</div>
+                                <figcaption>Before: [what was wrong]</figcaption>
                             </figure>
                             <figure class="case-compare__item">
                                 <div class="case-placeholder" role="img" aria-label="After screenshot placeholder">[After]</div>
@@ -135,21 +165,22 @@
                     </div>
 
                     <div class="case-decision">
-                        <h3 class="case-decision__title">[Decision 2]</h3>
-                        <p>[Repeat the before / after / options pattern. Two or three decisions is plenty.]</p>
-                    </div>
-
-                    <div class="case-decision">
-                        <h3 class="case-decision__title">Keeping Quick Order one click away in the header</h3>
-                        <p>Competitors often hid Quick Order several pages deep. Ours was already easy to find, and internal discussions told us customers rely on it heavily, so the redesign kept it as a prominent button in the header on every page.</p>
+                        <h3 class="case-decision__title">Making the site intuitive for everyday users</h3>
+                        <p>[What made the old site hard to use day to day, and what you changed &mdash; e.g. where key components sit on the page.]</p>
                         <div class="case-compare">
-                            <figure class="case-compare__item">
-                                <div class="case-placeholder" role="img" aria-label="Before screenshot placeholder">[Before]</div>
-                                <figcaption>Before: [what was wrong]</figcaption>
+                            <figure class="case-compare__item case-compare__item--tall">
+                                <a class="case-zoom" href="app/images/Legacy_HomePage_Guest.png" aria-label="Expand the legacy home page screenshot">
+                                    <img src="app/images/Legacy_HomePage_Guest.png" alt="The legacy BDIExpress home page on a phone: a header with search and a red Sign in or Register bar, then a long list of 16 product categories, then footer links">
+                                    <span class="case-zoom__hint" aria-hidden="true">Click to expand</span>
+                                </a>
+                                <figcaption>Before: The legacy home page on mobile, a long list of 16 product categories</figcaption>
                             </figure>
                             <figure class="case-compare__item">
-                                <div class="case-placeholder" role="img" aria-label="After screenshot placeholder">[After]</div>
-                                <figcaption>After: [what changed]</figcaption>
+                                <a class="case-zoom" href="app/images/HomePage_Guest.png" aria-label="Expand the redesigned home page screenshot">
+                                    <img src="app/images/HomePage_Guest.png" alt="The redesigned BDIExpress home page on a phone: a navy header with search, a We Offer Solutions! message, a yellow Register Now button beside an outlined Sign In button, a row of trusted brand logos, and Shop Categories below">
+                                    <span class="case-zoom__hint" aria-hidden="true">Click to expand</span>
+                                </a>
+                                <figcaption>After: The redesigned home page on mobile, with a clear message and next step before the categories</figcaption>
                             </figure>
                         </div>
                         <div class="case-options">

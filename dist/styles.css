@@ -1104,6 +1104,16 @@ main {
   color: #4a5568;
 }
 
+.case-compare__item--narrow {
+  max-width: 560px;
+}
+
+.case-compare__item--tall img {
+  aspect-ratio: 376/437;
+  object-fit: cover;
+  object-position: top;
+}
+
 .case-zoom {
   position: relative;
   display: block;
