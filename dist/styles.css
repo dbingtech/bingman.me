@@ -1072,6 +1072,9 @@ main {
   flex-direction: column;
   gap: 16px;
 }
+.case-decision > p {
+  margin: 0;
+}
 .case-decision + .case-decision {
   margin-top: 16px;
 }

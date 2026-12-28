@@ -119,8 +119,9 @@
 
                     <div class="case-decision">
                         <h3 class="case-decision__title">Growing a style guide into a design system</h3>
-                        <p>I started with a three-page style guide covering colors, typography, and a few basic elements, then turned it into a living style guide in Figma. The developers were overseas, in a different time zone and working in a second language, so I split the work into two versions: a work-in-progress file where I could keep iterating, and a handoff file that held only finished specs.</p>
-                        <p>That split created a new problem. Components I thought were done kept changing in small ways, and every change had to be copied by hand from WIP to handoff. Details slipped through, and the developers built from whatever the handoff file said. That&rsquo;s when I learned about design tokens. Now color, type, and spacing values are defined once and flow into both files, so the handoff gets the right specs without me retyping them.</p>
+                        <p>I started with a three-page style guide covering colors, typography, and a few basic elements, then turned it into a living style guide in Figma. Gaps showed up quickly: the guide said nothing about headers, footers, or the states a component could be in, and I had no plan for where those belonged. The lead developer wanted one reference where every developer could see the requirements. The guide was clean and simple at that point, and I could already tell it wouldn&rsquo;t stay that way.</p>
+                        <p>My first handover was a single file &mdash; no work-in-progress version, no handoff version. The developers were overseas, in a different time zone and working in a second language, so they built from whatever I gave them rather than asking which parts were settled. Working it out from my own research and learning, I landed on two versions and spent about a month splitting them correctly: a work-in-progress file where I could keep iterating, and a handoff file holding only finished specs.</p>
+                        <p>Copying specs from WIP into handoff by hand exposed the next problem. It cost time, and it let one-offs through &mdash; the same button ending up slightly different from one page to the next. Design tokens solved both. I imported the variables from WIP into the handoff file, so color, type, and spacing are defined once; I still change or add a variable regularly, but it no longer disturbs what&rsquo;s already built.</p>
                         <p>The system now spans eight libraries. Each library is a step of Brad Frost&rsquo;s Atomic Design, but since a pattern library can have numerous components, I broke them into different categories (e.g. modals, cards, etc). Each library holds about a dozen components, and together they range from buttons and checkboxes to quantity pills and pagination to headers, footers, and product cards, all with defined variants and states.</p>
                         <p><strong>Result:</strong> With components, states, and tokens defined up front, developers stopped asking how things should look or behave. The questions that remain are about building them well.</p>
                         <div class="case-compare">
@@ -132,14 +133,6 @@
                                 <div class="case-placeholder" role="img" aria-label="After screenshot placeholder">[After]</div>
                                 <figcaption>After: [what changed]</figcaption>
                             </figure>
-                        </div>
-                        <div class="case-options">
-                            <p class="case-options__title">Options I weighed</p>
-                            <ul>
-                                <li>[Option A &mdash; why not]</li>
-                                <li>[Option B &mdash; why not]</li>
-                                <li class="case-options__chosen">[Option C &mdash; chosen, and the evidence behind it]</li>
-                            </ul>
                         </div>
                     </div>
 
