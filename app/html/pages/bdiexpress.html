@@ -95,6 +95,55 @@
                     <h2 class="case-section__title">Key decisions</h2>
 
                     <div class="case-decision">
+                        <h3 class="case-decision__title">Putting the documentation where the designs live</h3>
+                        <p><strong>Documentation: from five platforms to one.</strong> I started in OneNote because the developers already used it for their own documentation. But its drawing and shape tools were too clumsy to call out specific details on a wireframe. SharePoint and Microsoft Loop offered nothing better. Next I moved to Notion, where I was already tracking every component and page in a table. There, the problem was time: every update meant new screenshots and paragraphs explaining what they showed. That&rsquo;s when I realized the issue wasn&rsquo;t where the documentation lived, but how far it sat from the designs. So I moved it into Figma, with annotations on the wireframes themselves and links that jump to detailed views elsewhere on the same page. Developers now see the explanation right next to the thing being explained.</p>
+                        <div class="case-compare">
+                            <figure class="case-compare__item">
+                                <div class="case-placeholder" role="img" aria-label="Before screenshot placeholder">[Before]</div>
+                                <figcaption>Before: [what was wrong]</figcaption>
+                            </figure>
+                            <figure class="case-compare__item">
+                                <div class="case-placeholder" role="img" aria-label="After screenshot placeholder">[After]</div>
+                                <figcaption>After: [what changed]</figcaption>
+                            </figure>
+                        </div>
+                        <div class="case-options">
+                            <p class="case-options__title">Options I weighed</p>
+                            <ul>
+                                <li>[Option A &mdash; why not]</li>
+                                <li>[Option B &mdash; why not]</li>
+                                <li class="case-options__chosen">[Option C &mdash; chosen, and the evidence behind it]</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="case-decision">
+                        <h3 class="case-decision__title">Growing a style guide into a design system</h3>
+                        <p>I started with a three-page style guide covering colors, typography, and a few basic elements, then turned it into a living style guide in Figma. The developers were overseas, in a different time zone and working in a second language, so I split the work into two versions: a work-in-progress file where I could keep iterating, and a handoff file that held only finished specs.</p>
+                        <p>That split created a new problem. Components I thought were done kept changing in small ways, and every change had to be copied by hand from WIP to handoff. Details slipped through, and the developers built from whatever the handoff file said. That&rsquo;s when I learned about design tokens. Now color, type, and spacing values are defined once and flow into both files, so the handoff gets the right specs without me retyping them.</p>
+                        <p>The system now spans nine libraries [so that ___], with about a dozen core components and a dozen complex components (breadcrumbs, the pill bar, the add-to-cart button, homepage categories), all with defined variants and states.</p>
+                        <p><strong>Result:</strong> With components, states, and tokens defined up front, developers stopped asking how things should look or behave. The questions that remain are about building them well.</p>
+                        <div class="case-compare">
+                            <figure class="case-compare__item">
+                                <div class="case-placeholder" role="img" aria-label="Before screenshot placeholder">[Before]</div>
+                                <figcaption>Before: [what was wrong]</figcaption>
+                            </figure>
+                            <figure class="case-compare__item">
+                                <div class="case-placeholder" role="img" aria-label="After screenshot placeholder">[After]</div>
+                                <figcaption>After: [what changed]</figcaption>
+                            </figure>
+                        </div>
+                        <div class="case-options">
+                            <p class="case-options__title">Options I weighed</p>
+                            <ul>
+                                <li>[Option A &mdash; why not]</li>
+                                <li>[Option B &mdash; why not]</li>
+                                <li class="case-options__chosen">[Option C &mdash; chosen, and the evidence behind it]</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="case-decision">
                         <h3 class="case-decision__title">Keeping button colors consistent across every page</h3>
                         <p>Developers had been choosing button colors page by page, so the same action could look different from one page to the next. I set one rule for the whole site: the primary call to action is always the same color, and the secondary button, usually Buy Now, is a darker tone of that color. Buyers can tell the two apart at a glance and recognize them wherever they appear.</p>
                         <div class="case-compare">
@@ -123,58 +172,6 @@
                             </ul>
                         </div>
                     </div>
-
-                    <div class="case-decision">
-                        <h3 class="case-decision__title">Making every page work on desktop and mobile</h3>
-                        <p>The platform upgrade gave BDIExpress a mobile site that had never been designed. I designed each page for desktop and mobile together, using the same components and colors at every size and rearranging them to fit the screen, so moving between devices feels as seamless as possible.</p>
-                        <div class="case-compare">
-                            <figure class="case-compare__item">
-                                <div class="case-placeholder" role="img" aria-label="Before screenshot placeholder">[Before]</div>
-                                <figcaption>Before: [what was wrong]</figcaption>
-                            </figure>
-                            <figure class="case-compare__item">
-                                <div class="case-placeholder" role="img" aria-label="After screenshot placeholder">[After]</div>
-                                <figcaption>After: [what changed]</figcaption>
-                            </figure>
-                        </div>
-                        <div class="case-options">
-                            <p class="case-options__title">Options I weighed</p>
-                            <ul>
-                                <li>[Option A &mdash; why not]</li>
-                                <li>[Option B &mdash; why not]</li>
-                                <li class="case-options__chosen">[Option C &mdash; chosen, and the evidence behind it]</li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="case-decision">
-                        <h3 class="case-decision__title">Making the site intuitive for everyday users</h3>
-                        <p>[What made the old site hard to use day to day, and what you changed &mdash; e.g. where key components sit on the page.]</p>
-                        <div class="case-compare">
-                            <figure class="case-compare__item case-compare__item--tall">
-                                <a class="case-zoom" href="app/images/Legacy_HomePage_Guest.png" aria-label="Expand the legacy home page screenshot">
-                                    <img src="app/images/Legacy_HomePage_Guest.png" alt="The legacy BDIExpress home page on a phone: a header with search and a red Sign in or Register bar, then a long list of 16 product categories, then footer links">
-                                    <span class="case-zoom__hint" aria-hidden="true">Click to expand</span>
-                                </a>
-                                <figcaption>Before: The legacy home page on mobile, a long list of 16 product categories</figcaption>
-                            </figure>
-                            <figure class="case-compare__item">
-                                <a class="case-zoom" href="app/images/HomePage_Guest.png" aria-label="Expand the redesigned home page screenshot">
-                                    <img src="app/images/HomePage_Guest.png" alt="The redesigned BDIExpress home page on a phone: a navy header with search, a We Offer Solutions! message, a yellow Register Now button beside an outlined Sign In button, a row of trusted brand logos, and Shop Categories below">
-                                    <span class="case-zoom__hint" aria-hidden="true">Click to expand</span>
-                                </a>
-                                <figcaption>After: The redesigned home page on mobile, with a clear message and next step before the categories</figcaption>
-                            </figure>
-                        </div>
-                        <div class="case-options">
-                            <p class="case-options__title">Options I weighed</p>
-                            <ul>
-                                <li>[Option A &mdash; why not]</li>
-                                <li>[Option B &mdash; why not]</li>
-                                <li class="case-options__chosen">[Option C &mdash; chosen, and the evidence behind it]</li>
-                            </ul>
-                        </div>
-                    </div>
                 </section>
 
                 <section id="outcome" class="case-section">
@@ -189,7 +186,7 @@
 
                 <section id="next" class="case-section">
                     <h2 class="case-section__title">What I&rsquo;d do next</h2>
-                    <p>[One honest paragraph: what you&rsquo;d test, change, or measure with more time. Reviewers read this as judgment.]</p>
+                    <p>Developers, the project manager, and the UX team used to go back and forth often because wireframes and documentation were missing details. I changed our handoff so each Figma file now includes the states, breakpoints, tokens, and interaction notes developers need to build from. I also built an interactive prototype so they can see how everything should behave. Together, these cut follow-up questions from several rounds per feature to one or two.</p>
                 </section>
 
                 <nav class="case-pager" aria-label="Case studies">
